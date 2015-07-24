@@ -10,3 +10,6 @@
     - sort by download
     - centos
     - https://atlas.hashicorp.com/chef/boxes/centos-6.5
+
+# Command Line
+- C:\Users\remote\Documents\centos6
